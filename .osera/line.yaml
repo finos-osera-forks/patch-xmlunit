@@ -1,0 +1,10 @@
+# Licensed under the Apache License, Version 2.0: https://www.apache.org/licenses/LICENSE-2.0
+line: xmlunit2-2.9
+repository: patch-xmlunit
+members:
+  - org.xmlunit:xmlunit-core
+  - org.xmlunit:xmlunit-assertj
+  - org.xmlunit:xmlunit-assertj3
+  - org.xmlunit:xmlunit-legacy
+  - org.xmlunit:xmlunit-matchers
+  - org.xmlunit:xmlunit-placeholders
